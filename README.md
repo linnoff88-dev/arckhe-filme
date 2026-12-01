@@ -1,4 +1,4 @@
-[![arckhe-inemafilme — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemafilme/)
+[![arckhe-inemafilme — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemafilme/guia/index.html)
 
 # arckhefilme
 
