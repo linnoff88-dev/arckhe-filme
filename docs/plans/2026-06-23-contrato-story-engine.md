@@ -193,7 +193,7 @@ promessa_central: "vai dar certo?"
 duracao_alvo_s: 120
 formato: "16:9"
 voz_narrador: bella
-look_padrao: cARCKHÉ-dramatico
+look_padrao: cinema-dramatico
 ---
 
 <!-- personagem: nome=jake | aparencia=ex-fuzileiro de cabelo raspado -->
@@ -463,7 +463,7 @@ promessa_central: "Jake vai abandonar os humanos pelos Na'vi — e a que preco?"
 duracao_alvo_s: 60
 formato: "16:9"
 voz_narrador: bella
-look_padrao: cARCKHÉ-dramatico
+look_padrao: cinema-dramatico
 ---
 
 <!-- personagem: nome=jake | aparencia=ex-fuzileiro, ~30 anos, cabelo raspado, cicatriz na sobrancelha -->

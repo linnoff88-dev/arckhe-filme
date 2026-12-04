@@ -2,7 +2,7 @@
 
 O motor (`scripts/engine.mjs`) já aplica a maior parte disto automaticamente a partir da
 **emoção de cada beat**. Este doc é a referência do que existe e como a gente usa.
-Catálogo canônico profundo (verbo de cARCKHÉ → primitivo): `pixflow-trailer/inteligencia-direcao.md`.
+Catálogo canônico profundo (verbo de cinema → primitivo): `pixflow-trailer/inteligencia-direcao.md`.
 Implementação: `pixflow/skill/src/camera.js` (18 câmeras) e `src/looks.js` (6 looks).
 
 ## Princípio nº 1 (o que matou a v1)
@@ -33,7 +33,7 @@ só custa geração de imagem. Então seja generoso no nº de planos.
 | esperanca | hope | aerial, crane, pull_out, push_in, ken_burns | ~1.9s |
 
 ## Looks (6) e o que cada um liga
-- `cARCKHÉ-dramatico` — grain+vignette+chroma+bloom (emoção, rosto, íntimo)
+- `cinema-dramatico` — grain+vignette+chroma+bloom (emoção, rosto, íntimo)
 - `sci-fi-cyberpunk` — vignette alta+chroma forte+bloom (tech, frio, dissolução/glitch)
 - `noir-film` — grain+vignette alta (sóbrio, cartela, mundo morto)
 - `retro-vhs` — grain+chroma alto (flashback)

@@ -10,7 +10,7 @@ promessa_central: "vai dar certo?"
 duracao_alvo_s: 120
 formato: "16:9"
 voz_narrador: bella
-look_padrao: cARCKHÉ-dramatico
+look_padrao: cinema-dramatico
 ---
 
 <!-- personagem: nome=jake | aparencia=ex-fuzileiro de cabelo raspado -->

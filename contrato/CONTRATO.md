@@ -47,7 +47,7 @@ A "junta" do ARCKHÉfilme. Duas camadas: `historia.md` (humano) → `historia.js
   "versao_contrato": "ARCKHÉfilme.historia/v1",
   "id": "...", "titulo": "...", "logline": "...", "promessa_central": "...",
   "duracao_alvo_s": 60, "formato": "16:9", "voz_narrador": "bella",
-  "look_padrao": "cARCKHÉ-dramatico",
+  "look_padrao": "cinema-dramatico",
   "personagens": [ { "nome": "jake", "aparencia": "..." } ],
   "beats": [
     {

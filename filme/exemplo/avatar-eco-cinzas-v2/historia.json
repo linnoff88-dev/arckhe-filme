@@ -7,7 +7,7 @@
   "duracao_alvo_s": 300,
   "formato": "16:9",
   "voz_narrador": "bella",
-  "look_padrao": "cARCKHÉ-dramatico",
+  "look_padrao": "cinema-dramatico",
   "personagens": [
     {
       "nome": "rini",
@@ -113,7 +113,7 @@
           "neto",
           "rini"
         ],
-        "look_sugerido": "cARCKHÉ-dramatico"
+        "look_sugerido": "cinema-dramatico"
       },
       "falas": [
         {
@@ -182,7 +182,7 @@
           "rini",
           "neto"
         ],
-        "look_sugerido": "cARCKHÉ-dramatico"
+        "look_sugerido": "cinema-dramatico"
       },
       "falas": [
         {

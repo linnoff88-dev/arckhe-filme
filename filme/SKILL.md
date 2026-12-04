@@ -28,7 +28,7 @@ Direção de câmera/efeitos: ver `knowledge/direcao.md` (e o canônico `pixflow
    (longo — rode em background; ≈ proporcional à duração: ~2-3 min de filme ≈ 30-50 min).
 4. **Narração.** Copie `templates/narracao.template.py` → `narracao.py`, preencha `LINES` (bella + Giuseppe),
    cronometradas pelos `timeline.json → beatStart`. `python3 narracao.py` → `narracao.wav`.
-5. **Música + SFX.** `scripts/baixar_musica.sh "<query cARCKHÉtic build>" <dur>` → `music_bed.wav`.
+5. **Música + SFX.** `scripts/baixar_musica.sh "<query cinematic build>" <dur>` → `music_bed.wav`.
    `python3 scripts/build_sfx.py --climax-beat <beat do climax> --hit-beats <beat de tensao>` → `sfx.wav`.
 6. **Mux.** `scripts/mux.sh <project>` → mixa (música ducked + SFX + voz) e produz `<project>.mp4`
    (final) + `<project>-tg.mp4` (<50MB). Áudio é barato → itere por re-mux, sem re-render.

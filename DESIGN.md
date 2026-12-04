@@ -6,7 +6,7 @@
 ## 1. Visão geral
 
 `ARCKHÉfilme` gera um **filme/episódio narrado** que conta uma história inteira,
-estilo ARCKHÉref, usando o motor de cARCKHÉ do pixflow (parallax 2.5D
+estilo ARCKHÉref, usando o motor de cinema do pixflow (parallax 2.5D
 determinístico, **sem IA de vídeo**). A entrada é flexível:
 
 - Você passa um **roteiro** → ele usa.
@@ -64,7 +64,7 @@ promessa_central: "Jake vai abandonar os humanos pelos Na'vi — e a que preço?
 duracao_alvo_s: 300
 formato: "16:9"
 voz_narrador: bella
-look_padrao: cARCKHÉ-dramatico
+look_padrao: cinema-dramatico
 ---
 
 ## ato1 :: gancho
@@ -93,7 +93,7 @@ look_padrao: cARCKHÉ-dramatico
   "duracao_alvo_s": 300,
   "formato": "16:9",            // ou "9:16"
   "voz_narrador": "bella",
-  "look_padrao": "cARCKHÉ-dramatico",
+  "look_padrao": "cinema-dramatico",
   "personagens": [              // elenco; alimenta consistência visual (§6)
     { "nome": "jake", "aparencia": "ex-fuzileiro, ~30 anos, cabelo raspado, cicatriz..." }
   ],
