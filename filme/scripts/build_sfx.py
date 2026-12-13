@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """SFX -> sfx.wav. Baixa um braam (se faltar), acha o pico e crava o impacto no clímax (+ hits extras).
 Uso (no diretorio do projeto, com timeline.json presente):
-  python3 .../filme/scripts/build_sfx.py --climax-beat b8 --hit-beats b6
-  python3 .../filme/scripts/build_sfx.py --climax-sec 130.2 --hit-secs 88.7
+  python3 .../arckhe-filme/scripts/build_sfx.py --climax-beat b8 --hit-beats b6
+  python3 .../arckhe-filme/scripts/build_sfx.py --climax-sec 130.2 --hit-secs 88.7
 Lê os tempos dos beats de timeline.json -> beatStart. Requer ffmpeg, yt-dlp (via inemavox)."""
 import argparse, json, subprocess, wave, array, os, sys
 
