@@ -1,5 +1,5 @@
 # inemafilme
-[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme/)
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filme/guia/)
 
 
 Sistema de filme/episódio narrado (estilo inemaref, motor pixflow, sem IA de vídeo).
